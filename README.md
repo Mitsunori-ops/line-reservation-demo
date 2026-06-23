@@ -108,6 +108,14 @@ MIT License
 
 ---
 
+## 📽️ 構築手順スライド
+
+LINE予約システムの構築手順を10枚のGoogleスライドにまとめています：
+
+**[構築手順スライド（全10枚）](https://docs.google.com/presentation/d/1zzEFNHBYEggiw9cHFyNoY0rmUOhLGqWeRxOV8FzdN6w)**
+
+---
+
 ## 🤖 開発について
 
 このシステムは **Claude Code**（Anthropic）を活用して設計・実装しました。
